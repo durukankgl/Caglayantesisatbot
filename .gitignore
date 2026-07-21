@@ -1,0 +1,21 @@
+# Build and IDE outputs
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+
+# Secret config files (Contains API Keys)
+appsettings.Development.json
+*.env
+
+# SQLite local databases
+*.db
+*.db-shm
+*.db-wal
+
+# Frontend dependencies and builds
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.angular/
+Frontend/.vscode/

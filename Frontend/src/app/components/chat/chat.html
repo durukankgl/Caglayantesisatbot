@@ -1,0 +1,22 @@
+<div class="chat-container notranslate" translate="no">
+  <div class="chat-header">
+    <h3>🛠️ Çağlayan Tesisat Asistanı</h3>
+  </div>
+
+  <div class="chat-messages">
+    <div *ngFor="let msg of messages" [ngClass]="{'user-msg': msg.sender === 'user', 'bot-msg': msg.sender !== 'user'}" class="message-wrapper">
+      <div class="message-bubble">
+        {{ msg.text }}
+      </div>
+    </div>
+  </div>
+
+  <div class="chat-footer">
+    <input 
+      type="text" 
+      [(ngModel)]="newMessage" 
+      (keyup.enter)="send()" 
+      placeholder="Mesajınızı yazınız..." />
+    <button (click)="send()">Gönder</button>
+  </div>
+</div>
